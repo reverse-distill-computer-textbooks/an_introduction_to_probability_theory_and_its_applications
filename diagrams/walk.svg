@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="160" viewBox="0 0 620 160" role="img" aria-labelledby="t">
+<title id="t">Absorbing boundaries</title>
+<rect width="620" height="160" rx="12" fill="#eef6fb"/>
+<g stroke="#365e79" stroke-width="4" fill="#fff">
+<line x1="100" y1="66" x2="520" y2="66"/><circle cx="100" cy="66" r="18" fill="#7bb5df"/><circle cx="240" cy="66" r="18"/><circle cx="380" cy="66" r="18"/><circle cx="520" cy="66" r="18" fill="#7bb5df"/>
+</g>
+<g font-family="system-ui,sans-serif" font-size="16" text-anchor="middle" fill="#15364b"><text x="100" y="72">0</text><text x="240" y="72">1</text><text x="380" y="72">2</text><text x="520" y="72">3</text>
+<text x="100" y="119">absorbed</text><text x="310" y="119">still moving at deadline</text><text x="520" y="119">absorbed</text></g>
+</svg>

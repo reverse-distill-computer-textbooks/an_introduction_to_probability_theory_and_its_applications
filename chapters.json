@@ -1,0 +1,202 @@
+[
+  {
+    "file": "README.md",
+    "title": "An Introduction to Probability Theory and Its Applications",
+    "part": "Start"
+  },
+  {
+    "file": "v1-ch00.md",
+    "title": "Vol. I · Probability as a modeling language",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch01.md",
+    "title": "Vol. I · I. Outcomes and events",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch02.md",
+    "title": "Vol. I · II. Counting samples before taking probabilities",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch03.md",
+    "title": "Vol. I · III. Fluctuations along coin-toss paths",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch04.md",
+    "title": "Vol. I · IV. Combining overlapping events",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch05.md",
+    "title": "Vol. I · V. Conditioning and independence",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch06.md",
+    "title": "Vol. I · VI. Binomial counts and rare arrivals",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch07.md",
+    "title": "Vol. I · VII. Approximating binomial sums by a normal law",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch08.md",
+    "title": "Vol. I · VIII. Infinite runs of Bernoulli trials",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch09.md",
+    "title": "Vol. I · IX. Random variables and their moments",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch10.md",
+    "title": "Vol. I · 10. When averages settle",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch11.md",
+    "title": "Vol. I · 11. Generating functions for integer counts",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch12.md",
+    "title": "Vol. I · 12. Random sums and branching",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch13.md",
+    "title": "Vol. I · 13. Event recurrence and renewals",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch14.md",
+    "title": "Vol. I · 14. Random walks and absorption",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch15.md",
+    "title": "Vol. I · 15. Markov chains and return behavior",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch16.md",
+    "title": "Vol. I · 16. Finite chains as linear systems",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v1-ch17.md",
+    "title": "Vol. I · 17. Continuous-time stochastic evolution",
+    "part": "Volume I · Third edition"
+  },
+  {
+    "file": "v2-ch01.md",
+    "title": "Vol. II · 01. From densities to delays",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch02.md",
+    "title": "Vol. II · 02. Distribution families and mixtures",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch03.md",
+    "title": "Vol. II · 03. Joint densities and Gaussian structure",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch04.md",
+    "title": "Vol. II · 04. The machinery behind probability measures",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch05.md",
+    "title": "Vol. II · 05. Probability laws in Euclidean space",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch06.md",
+    "title": "Vol. II · 06. A toolbox of laws and processes",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch07.md",
+    "title": "Vol. II · 07. Large numbers as an approximation tool",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch08.md",
+    "title": "Vol. II · 08. Weak limits, Gaussian scaling, and tail ratios",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch09.md",
+    "title": "Vol. II · 09. Infinite divisibility and continuous-time convolution",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch10.md",
+    "title": "Vol. II · 10. Markov semigroups and their generators",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch11.md",
+    "title": "Vol. II · XI · Regeneration across time",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch12.md",
+    "title": "Vol. II · XII · Walks on the real line",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch13.md",
+    "title": "Vol. II · XIII · Laplace-domain methods",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch14.md",
+    "title": "Vol. II · XIV · Applying Laplace transforms to processes",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch15.md",
+    "title": "Vol. II · XV · Probability in Fourier coordinates",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch16.md",
+    "title": "Vol. II · XVI · Beyond the Gaussian leading term",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch17.md",
+    "title": "Vol. II · XVII · Laws with arbitrary convolution roots",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch18.md",
+    "title": "Vol. II · XVIII · Fourier tools for passage problems",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "v2-ch19.md",
+    "title": "Vol. II · XIX · Spectra of functions and stochastic signals",
+    "part": "Volume II · Second edition"
+  },
+  {
+    "file": "examples.md",
+    "title": "Exact absorbing-walk lab",
+    "part": "Lab and sources"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Edition and references",
+    "part": "Lab and sources"
+  }
+]
